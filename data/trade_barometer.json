@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-29T10:20:30.476Z",
-  "analyzedJobs": 8314,
+  "updatedAt": "2026-11-29T21:46:07.710Z",
+  "analyzedJobs": 8325,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
       "tradeSlug": "sofer",
       "label": "Șofer",
-      "sampleSize": 436,
+      "sampleSize": 435,
       "hasSufficientData": true,
       "categoryType": "transport",
       "needleAngle": 15,
@@ -50,7 +50,7 @@
     "vanzator": {
       "tradeSlug": "vanzator",
       "label": "Vânzător",
-      "sampleSize": 765,
+      "sampleSize": 766,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -72,7 +72,7 @@
     "bucatar": {
       "tradeSlug": "bucatar",
       "label": "Bucătar",
-      "sampleSize": 530,
+      "sampleSize": 533,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 20,
@@ -94,7 +94,7 @@
     "manipulant": {
       "tradeSlug": "manipulant",
       "label": "Manipulant marfă",
-      "sampleSize": 477,
+      "sampleSize": 479,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -40,
@@ -138,7 +138,7 @@
     "curatenie": {
       "tradeSlug": "curatenie",
       "label": "Curățenie / Menaj",
-      "sampleSize": 733,
+      "sampleSize": 737,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -50,
@@ -204,7 +204,7 @@
     "zidar": {
       "tradeSlug": "zidar",
       "label": "Zidar / Constructor",
-      "sampleSize": 321,
+      "sampleSize": 322,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -10,
