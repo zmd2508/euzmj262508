@@ -253,9 +253,9 @@ function extractEuroSalary(rawText, countryCode = '') {
         .replace(/&euro;/gi, '€')
         .replace(/\r\n/g, '\n');
 
-    // Disqualify km allowances & corporate non-salary numbers
+    // Disqualify km allowances & corporate non-salary numbers / tax deductions
     clean = clean.replace(/(?:€|EUR)?\s*0[.,]\d{1,2}\s*(?:€|EUR|ct|cent)?\s*(?:per|\/)\s*(?:km|kilometer)/gi, '');
-    clean = clean.replace(/([^.\n;?!]*\b(?:budget|buget|ad\s*spend|turnover|cifr[aă]\s*de\s*afaceri|omzet|annual\s*revenue|company\s*revenue|investment|investi[tț]ii)\b[^.\n;?!]*)/gi, '');
+    clean = clean.replace(/([^.\n;?!]*\b(?:budget|buget|ad\s*spend|turnover|cifr[aă]\s*de\s*afaceri|omzet|annual\s*revenue|company\s*revenue|investment|investi[tț]ii|tax\s+deductions?|deduction\s+for|standard\s+deduction|double\s+housekeeping)\b[^.\n;?!]*)/gi, '');
 
     const upperCode = String(countryCode || '').toUpperCase();
     const isScandiCountry = ['DK', 'NO', 'SE'].includes(upperCode);
@@ -320,23 +320,52 @@ function extractEuroSalary(rawText, countryCode = '') {
         }
     }
 
-    const scandiMonthlyRegex = /(\d{2,3}[.,\s]?\d{3})\s*(?:-|–|tot|to)?\s*(\d{2,3}[.,\s]?\d{3})?\s*(nok|sek|dkk|kr\.?|kroner|kronor)\s*(?:gross|brut|net|netto)?\s*(?:\/|\s*per\s*|\s*i\s*)?\s*(?:month|mnd|måned|månad|lună|pm)?\b/i;
+    const scandiAnnualPatterns = [
+        /(?<![\d.,])(\d{1,3}(?:[.,\s]\d{3}){1,2})(?:\s*(?:-|–|tot|to)\s*(\d{1,3}(?:[.,\s]\d{3}){1,2}))?\s*(nok|sek|dkk|kr\.?|kroner|kronor)\s*(?:gross|brut|net|netto)?\s*(?:\/|\s*per\s*|\s*a\s*|\s*om\s*)\s*(?:year|annum|yr|[aå]r|[aå]ret)\b/i,
+        /(?:annual|yearly)\s+(?:base\s+)?(?:salary|pay|wage|compensation)[^.\n]{0,35}?(?<![\d.,])(\d{1,3}(?:[.,\s]\d{3}){1,2})(?:\s*(?:-|–|to|and)\s*(\d{1,3}(?:[.,\s]\d{3}){1,2}))?\s*(nok|sek|dkk|kr\.?|kroner|kronor)\b/i
+    ];
+    for (const rx of scandiAnnualPatterns) {
+        const mAnn = clean.match(rx);
+        if (mAnn && mAnn[1]) {
+            const val1 = parseInt(mAnn[1].replace(/[\s.,]/g, ''), 10);
+            if (!isNaN(val1) && val1 >= 180000 && val1 <= 3000000) {
+                const val2 = mAnn[2] ? parseInt(mAnn[2].replace(/[\s.,]/g, ''), 10) : null;
+                let detectedCurr = (mAnn[3] || defaultCurr).replace(/\./g, '').toUpperCase();
+                if (detectedCurr === 'KR' || detectedCurr === 'KRONER' || detectedCurr === 'KRONOR') {
+                    detectedCurr = defaultCurr;
+                }
+                const eur1 = Math.round(toApproxEur(val1 / 12, detectedCurr));
+                const eur2 = (val2 && !isNaN(val2) && val2 > val1 && val2 <= 3000000) ? Math.round(toApproxEur(val2 / 12, detectedCurr)) : null;
+                const isNet = /netto|\bnet\b/i.test(mAnn[0]);
+                const displayVal = eur2
+                    ? `~€${eur1.toLocaleString('ro-RO')} - €${eur2.toLocaleString('ro-RO')} / lună`
+                    : `~€${eur1.toLocaleString('ro-RO')} / lună`;
+                return { salaryMin: displayVal, salaryType: isNet ? 'net' : 'gross', rawValue: eur1 };
+            }
+        }
+    }
+
+    const scandiMonthlyRegex = /(?<![\d.,])(\d{2,3}[.,\s]?\d{3})\s*(?:-|–|tot|to)?\s*(\d{2,3}[.,\s]?\d{3})?\s*(nok|sek|dkk|kr\.?|kroner|kronor)\s*(?:gross|brut|net|netto)?\s*(?:\/|\s*per\s*|\s*i\s*)?\s*(?:month|mnd|måned|månad|lună|pm)?\b/i;
     const mScandiMonthly = clean.match(scandiMonthlyRegex);
     if (mScandiMonthly && mScandiMonthly[1]) {
-        const val1 = parseInt(mScandiMonthly[1].replace(/[\s.,]/g, ''), 10);
-        if (!isNaN(val1) && val1 >= 18000 && val1 <= 250000) {
-            const val2 = mScandiMonthly[2] ? parseInt(mScandiMonthly[2].replace(/[\s.,]/g, ''), 10) : null;
-            let detectedCurr = (mScandiMonthly[3] || defaultCurr).replace(/\./g, '').toUpperCase();
-            if (detectedCurr === 'KR' || detectedCurr === 'KRONER' || detectedCurr === 'KRONOR') {
-                detectedCurr = defaultCurr;
+        const ctxBefore = clean.slice(Math.max(0, mScandiMonthly.index - 40), mScandiMonthly.index);
+        const ctxAfter = clean.slice(mScandiMonthly.index + mScandiMonthly[0].length, mScandiMonthly.index + mScandiMonthly[0].length + 25);
+        if (!/(?:annual|yearly)/i.test(ctxBefore) && !/^\s*(?:\/|\s*per\s*|\s*a\s*)?\s*(?:year|yr|annum|[aå]r|[aå]ret)\b/i.test(ctxAfter)) {
+            const val1 = parseInt(mScandiMonthly[1].replace(/[\s.,]/g, ''), 10);
+            if (!isNaN(val1) && val1 >= 18000 && val1 <= 250000) {
+                const val2 = mScandiMonthly[2] ? parseInt(mScandiMonthly[2].replace(/[\s.,]/g, ''), 10) : null;
+                let detectedCurr = (mScandiMonthly[3] || defaultCurr).replace(/\./g, '').toUpperCase();
+                if (detectedCurr === 'KR' || detectedCurr === 'KRONER' || detectedCurr === 'KRONOR') {
+                    detectedCurr = defaultCurr;
+                }
+                const eur1 = Math.round(toApproxEur(val1, detectedCurr));
+                const eur2 = (val2 && !isNaN(val2) && val2 > val1 && val2 <= 250000) ? Math.round(toApproxEur(val2, detectedCurr)) : null;
+                const isNet = /netto|\bnet\b/i.test(mScandiMonthly[0]);
+                const displayVal = eur2
+                    ? `~€${eur1.toLocaleString('ro-RO')} - €${eur2.toLocaleString('ro-RO')} / lună`
+                    : `~€${eur1.toLocaleString('ro-RO')} / lună`;
+                return { salaryMin: displayVal, salaryType: isNet ? 'net' : 'gross', rawValue: eur1 };
             }
-            const eur1 = Math.round(toApproxEur(val1, detectedCurr));
-            const eur2 = (val2 && !isNaN(val2) && val2 > val1 && val2 <= 250000) ? Math.round(toApproxEur(val2, detectedCurr)) : null;
-            const isNet = /netto|\bnet\b/i.test(mScandiMonthly[0]);
-            const displayVal = eur2
-                ? `~€${eur1.toLocaleString('ro-RO')} - €${eur2.toLocaleString('ro-RO')} / lună`
-                : `~€${eur1.toLocaleString('ro-RO')} / lună`;
-            return { salaryMin: displayVal, salaryType: isNet ? 'net' : 'gross', rawValue: eur1 };
         }
     }
 
