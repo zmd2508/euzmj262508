@@ -259,10 +259,13 @@ function extractEuroSalary(rawText, countryCode = '') {
 
     const upperCode = String(countryCode || '').toUpperCase();
     const isScandiCountry = ['DK', 'NO', 'SE'].includes(upperCode);
-    let defaultCurr = 'kr';
+    const SCANDI_EUR_RATES = { DKK: 7.46, NOK: 11.7, SEK: 11.4, KR: 10.5 };
+    let defaultCurr = 'KR';
     if (upperCode === 'NO') defaultCurr = 'NOK';
     else if (upperCode === 'SE') defaultCurr = 'SEK';
     else if (upperCode === 'DK') defaultCurr = 'DKK';
+
+    const toApproxEur = (amount, currCode) => amount / (SCANDI_EUR_RATES[currCode] || 10.5);
 
     const hasOtherCurrencyNear = (m) => {
         if (!m) return false;
@@ -270,7 +273,7 @@ function extractEuroSalary(rawText, countryCode = '') {
         return /\b(?:nok|sek|dkk|kr\.?|kroner|kronor|gbp|chf|pln|usd)\b|[£$]/i.test(tail);
     };
 
-    // 1. SCANDINAVIAN CURRENCIES FIRST (NOK / SEK / DKK / kr) — prevents DKK 100-150 from matching EUR!
+    // 1. SCANDINAVIAN CURRENCIES FIRST (NOK / SEK / DKK / kr) -> converted cleanly to ~€
     const scandiHourlyPatterns = [
         /(\d{2,4}(?:[.,]\d{1,2})?)\s*(?:-|–|tot|to)?\s*(\d{2,4}(?:[.,]\d{1,2})?)?\s*(nok|sek|dkk|kr\.?|kroner|kronor)\s*(?:gross|brut|net|netto)?\s*(?:\/|\s*per\s*|\s*i\s*)\s*(?:hour|h|time|timen|timme|uur|t)\b/i,
         /(?:hourly\s+(?:wage|rate|salary)|timel[øo]n|timl[öo]n|timesats|timel[øo]nn)\s*[:=-]?\s*(\d{2,4}(?:[.,]\d{1,2})?)\s*(?:-|–|tot|to)?\s*(\d{2,4}(?:[.,]\d{1,2})?)?\s*(nok|sek|dkk|kr\.?|kroner|kronor)?/i
@@ -288,11 +291,13 @@ function extractEuroSalary(rawText, countryCode = '') {
                 if (detectedCurr === 'KR' || detectedCurr === 'KRONER' || detectedCurr === 'KRONOR') {
                     detectedCurr = defaultCurr;
                 }
+                const eur1 = toApproxEur(val1, detectedCurr);
+                const eur2 = (val2 && !isNaN(val2) && val2 > val1 && val2 <= 1500) ? toApproxEur(val2, detectedCurr) : null;
                 const isNet = /netto|\bnet\b/i.test(mScandi[0]);
-                const displayVal = (val2 && !isNaN(val2) && val2 > val1 && val2 <= 1500)
-                    ? `${Math.round(val1)} - ${Math.round(val2)} ${detectedCurr} / oră`
-                    : `${Math.round(val1)} ${detectedCurr} / oră`;
-                return { salaryMin: displayVal, salaryType: isNet ? 'net' : 'gross', rawValue: Math.round(val1) };
+                const displayVal = eur2
+                    ? `~€${eur1.toFixed(2)} - €${eur2.toFixed(2)} / oră`
+                    : `~€${eur1.toFixed(2)} / oră`;
+                return { salaryMin: displayVal, salaryType: isNet ? 'net' : 'gross', rawValue: Number(eur1.toFixed(2)) };
             }
         }
     }
@@ -305,11 +310,13 @@ function extractEuroSalary(rawText, countryCode = '') {
             const val2 = mScandiWeekly[2] ? parseInt(mScandiWeekly[2].replace(/[\s.,]/g, ''), 10) : null;
             let detectedCurr = (mScandiWeekly[3] || defaultCurr).replace(/\./g, '').toUpperCase();
             if (detectedCurr === 'KR' || detectedCurr === 'KRONER' || detectedCurr === 'KRONOR') detectedCurr = defaultCurr;
+            const eur1 = Math.round(toApproxEur(val1, detectedCurr));
+            const eur2 = (val2 && !isNaN(val2) && val2 > val1 && val2 <= 20000) ? Math.round(toApproxEur(val2, detectedCurr)) : null;
             const isNet = /netto|\bnet\b/i.test(mScandiWeekly[0]);
-            const displayVal = (val2 && !isNaN(val2) && val2 > val1 && val2 <= 20000)
-                ? `${val1.toLocaleString('ro-RO')} - ${val2.toLocaleString('ro-RO')} ${detectedCurr} / săpt`
-                : `${val1.toLocaleString('ro-RO')} ${detectedCurr} / săpt`;
-            return { salaryMin: displayVal, salaryType: isNet ? 'net' : 'gross', rawValue: val1 };
+            const displayVal = eur2
+                ? `~€${eur1.toLocaleString('ro-RO')} - €${eur2.toLocaleString('ro-RO')} / săpt`
+                : `~€${eur1.toLocaleString('ro-RO')} / săpt`;
+            return { salaryMin: displayVal, salaryType: isNet ? 'net' : 'gross', rawValue: Math.round(eur1 * 4.33) };
         }
     }
 
@@ -323,11 +330,13 @@ function extractEuroSalary(rawText, countryCode = '') {
             if (detectedCurr === 'KR' || detectedCurr === 'KRONER' || detectedCurr === 'KRONOR') {
                 detectedCurr = defaultCurr;
             }
+            const eur1 = Math.round(toApproxEur(val1, detectedCurr));
+            const eur2 = (val2 && !isNaN(val2) && val2 > val1 && val2 <= 250000) ? Math.round(toApproxEur(val2, detectedCurr)) : null;
             const isNet = /netto|\bnet\b/i.test(mScandiMonthly[0]);
-            const displayVal = (val2 && !isNaN(val2) && val2 > val1 && val2 <= 250000)
-                ? `${val1.toLocaleString('ro-RO')} - ${val2.toLocaleString('ro-RO')} ${detectedCurr} / lună`
-                : `${val1.toLocaleString('ro-RO')} ${detectedCurr} / lună`;
-            return { salaryMin: displayVal, salaryType: isNet ? 'net' : 'gross', rawValue: val1 };
+            const displayVal = eur2
+                ? `~€${eur1.toLocaleString('ro-RO')} - €${eur2.toLocaleString('ro-RO')} / lună`
+                : `~€${eur1.toLocaleString('ro-RO')} / lună`;
+            return { salaryMin: displayVal, salaryType: isNet ? 'net' : 'gross', rawValue: eur1 };
         }
     }
 
