@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T10:38:13.142Z",
-  "analyzedJobs": 7444,
+  "updatedAt": "2026-12-05T21:59:45.317Z",
+  "analyzedJobs": 7455,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
@@ -28,7 +28,7 @@
     "mecanic": {
       "tradeSlug": "mecanic",
       "label": "Mecanic",
-      "sampleSize": 303,
+      "sampleSize": 304,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 25,
@@ -50,7 +50,7 @@
     "vanzator": {
       "tradeSlug": "vanzator",
       "label": "Vânzător",
-      "sampleSize": 606,
+      "sampleSize": 605,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -138,7 +138,7 @@
     "curatenie": {
       "tradeSlug": "curatenie",
       "label": "Curățenie / Menaj",
-      "sampleSize": 712,
+      "sampleSize": 713,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -50,
@@ -226,7 +226,7 @@
     "stivuitorist": {
       "tradeSlug": "stivuitorist",
       "label": "Stivuitorist",
-      "sampleSize": 101,
+      "sampleSize": 104,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 15,
@@ -235,14 +235,14 @@
       "minLegalNet": 2700,
       "grossLegal": 4350,
       "p25": 2750,
-      "median": 3100,
+      "median": 3050,
       "p75": 3500,
       "entryRange": "~2.750 – 3.250 lei",
       "experiencedRange": "~3.400 – 4.250 lei",
       "narrative": {
         "p1": "În ofertele din piață, salariile de pornire pentru debutanți încep de regulă de la <strong>~2.750 – 3.250 lei</strong> pe contract.",
         "p2": "La care se pot adăuga tichete de masă, bonusuri de performanță sau sporuri de tură/noapte, în funcție de companie.",
-        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.100 lei net</strong>, iar uneori poate chiar depăși <strong>~3.500 lei net</strong> în unele companii mari sau industriale."
+        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.050 lei net</strong>, iar uneori poate chiar depăși <strong>~3.500 lei net</strong> în unele companii mari sau industriale."
       }
     },
     "tamplar": {
@@ -314,7 +314,7 @@
     "croitor": {
       "tradeSlug": "croitor",
       "label": "Croitor / Confecționer",
-      "sampleSize": 181,
+      "sampleSize": 182,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
