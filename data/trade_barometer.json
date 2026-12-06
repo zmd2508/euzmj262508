@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-06T10:18:03.452Z",
-  "analyzedJobs": 7411,
+  "updatedAt": "2026-12-06T21:53:23.789Z",
+  "analyzedJobs": 7421,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
       "tradeSlug": "sofer",
       "label": "Șofer",
-      "sampleSize": 416,
+      "sampleSize": 417,
       "hasSufficientData": true,
       "categoryType": "transport",
       "needleAngle": 15,
@@ -50,7 +50,7 @@
     "vanzator": {
       "tradeSlug": "vanzator",
       "label": "Vânzător",
-      "sampleSize": 600,
+      "sampleSize": 602,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -72,7 +72,7 @@
     "bucatar": {
       "tradeSlug": "bucatar",
       "label": "Bucătar",
-      "sampleSize": 527,
+      "sampleSize": 530,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 20,
@@ -94,7 +94,7 @@
     "manipulant": {
       "tradeSlug": "manipulant",
       "label": "Manipulant marfă",
-      "sampleSize": 429,
+      "sampleSize": 431,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -40,
@@ -138,7 +138,7 @@
     "curatenie": {
       "tradeSlug": "curatenie",
       "label": "Curățenie / Menaj",
-      "sampleSize": 711,
+      "sampleSize": 715,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -50,
@@ -336,7 +336,7 @@
     "ospatar": {
       "tradeSlug": "ospatar",
       "label": "Ospătar / Chelner",
-      "sampleSize": 142,
+      "sampleSize": 143,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 15,
