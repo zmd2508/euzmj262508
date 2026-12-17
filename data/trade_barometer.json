@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T22:17:24.159Z",
-  "analyzedJobs": 8480,
+  "updatedAt": "2026-12-17T08:25:42.890Z",
+  "analyzedJobs": 8349,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
       "tradeSlug": "sofer",
       "label": "Șofer",
-      "sampleSize": 474,
+      "sampleSize": 468,
       "hasSufficientData": true,
       "categoryType": "transport",
       "needleAngle": 15,
@@ -28,7 +28,7 @@
     "mecanic": {
       "tradeSlug": "mecanic",
       "label": "Mecanic",
-      "sampleSize": 381,
+      "sampleSize": 377,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 25,
@@ -50,7 +50,7 @@
     "vanzator": {
       "tradeSlug": "vanzator",
       "label": "Vânzător",
-      "sampleSize": 619,
+      "sampleSize": 608,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -72,7 +72,7 @@
     "bucatar": {
       "tradeSlug": "bucatar",
       "label": "Bucătar",
-      "sampleSize": 623,
+      "sampleSize": 614,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 20,
@@ -94,7 +94,7 @@
     "manipulant": {
       "tradeSlug": "manipulant",
       "label": "Manipulant marfă",
-      "sampleSize": 502,
+      "sampleSize": 496,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -40,
@@ -116,7 +116,7 @@
     "electrician": {
       "tradeSlug": "electrician",
       "label": "Electrician",
-      "sampleSize": 316,
+      "sampleSize": 311,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 30,
@@ -138,7 +138,7 @@
     "curatenie": {
       "tradeSlug": "curatenie",
       "label": "Curățenie / Menaj",
-      "sampleSize": 891,
+      "sampleSize": 879,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -50,
@@ -160,7 +160,7 @@
     "paznic": {
       "tradeSlug": "paznic",
       "label": "Paznic / Securitate",
-      "sampleSize": 169,
+      "sampleSize": 165,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -182,21 +182,21 @@
     "sudor": {
       "tradeSlug": "sudor",
       "label": "Sudor",
-      "sampleSize": 126,
+      "sampleSize": 124,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 25,
-      "headlineSalary": "de la ~2.750 lei net",
-      "startingNet": 2750,
+      "headlineSalary": "de la ~2.700 lei net",
+      "startingNet": 2700,
       "minLegalNet": 2700,
       "grossLegal": 4350,
-      "p25": 2750,
+      "p25": 2700,
       "median": 3150,
       "p75": 3500,
-      "entryRange": "~2.750 – 3.250 lei",
+      "entryRange": "~2.700 – 3.200 lei",
       "experiencedRange": "~3.400 – 4.250 lei",
       "narrative": {
-        "p1": "În ofertele din piață, salariile de pornire pentru debutanți încep de regulă de la <strong>~2.750 – 3.250 lei</strong> pe contract.",
+        "p1": "În ofertele din piață, salariile de pornire pentru debutanți încep de regulă de la <strong>~2.700 – 3.200 lei</strong> pe contract.",
         "p2": "La care se pot adăuga tichete de masă, bonusuri de performanță sau sporuri de tură/noapte, în funcție de companie.",
         "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.150 lei net</strong>, iar uneori poate chiar depăși <strong>~3.500 lei net</strong> în unele companii mari sau industriale."
       }
@@ -204,7 +204,7 @@
     "zidar": {
       "tradeSlug": "zidar",
       "label": "Zidar / Constructor",
-      "sampleSize": 341,
+      "sampleSize": 338,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -10,
@@ -226,7 +226,7 @@
     "stivuitorist": {
       "tradeSlug": "stivuitorist",
       "label": "Stivuitorist",
-      "sampleSize": 116,
+      "sampleSize": 115,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 15,
@@ -248,7 +248,7 @@
     "tamplar": {
       "tradeSlug": "tamplar",
       "label": "Tâmplar",
-      "sampleSize": 144,
+      "sampleSize": 139,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -5,
@@ -292,7 +292,7 @@
     "lacatus": {
       "tradeSlug": "lacatus",
       "label": "Lăcătuș mecanic",
-      "sampleSize": 137,
+      "sampleSize": 136,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -10,
@@ -314,7 +314,7 @@
     "croitor": {
       "tradeSlug": "croitor",
       "label": "Croitor / Confecționer",
-      "sampleSize": 211,
+      "sampleSize": 208,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -324,7 +324,7 @@
       "grossLegal": 4350,
       "p25": 2700,
       "median": 2700,
-      "p75": 2750,
+      "p75": 2800,
       "entryRange": "~2.700 – 3.200 lei",
       "experiencedRange": "~3.200 – 3.600 lei",
       "narrative": {
@@ -336,7 +336,7 @@
     "ospatar": {
       "tradeSlug": "ospatar",
       "label": "Ospătar / Chelner",
-      "sampleSize": 165,
+      "sampleSize": 159,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 15,
@@ -358,7 +358,7 @@
     "curier": {
       "tradeSlug": "curier",
       "label": "Curier / Livrator",
-      "sampleSize": 123,
+      "sampleSize": 122,
       "hasSufficientData": true,
       "categoryType": "curier",
       "needleAngle": 15,
@@ -380,7 +380,7 @@
     "asistent-medical": {
       "tradeSlug": "asistent-medical",
       "label": "Asistent medical",
-      "sampleSize": 197,
+      "sampleSize": 192,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 20,
@@ -402,7 +402,7 @@
     "contabil": {
       "tradeSlug": "contabil",
       "label": "Contabil / Financiar",
-      "sampleSize": 136,
+      "sampleSize": 132,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 45,
@@ -411,20 +411,20 @@
       "minLegalNet": 2700,
       "grossLegal": 4350,
       "p25": 2800,
-      "median": 3600,
-      "p75": 4800,
+      "median": 3500,
+      "p75": 5000,
       "entryRange": "~2.800 – 3.300 lei",
       "experiencedRange": "~3.700 – 5.550 lei",
       "narrative": {
         "p1": "În ofertele din piață, salariile de pornire pentru debutanți încep de regulă de la <strong>~2.800 – 3.300 lei</strong> pe contract.",
         "p2": "La care se pot adăuga tichete de masă, bonusuri de performanță sau sporuri de tură/noapte, în funcție de companie.",
-        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.600 lei net</strong>, iar uneori poate chiar depăși <strong>~4.800 lei net</strong> în unele companii mari sau industriale."
+        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.500 lei net</strong>, iar uneori poate chiar depăși <strong>~5.000 lei net</strong> în unele companii mari sau industriale."
       }
     },
     "inginer": {
       "tradeSlug": "inginer",
       "label": "Inginer",
-      "sampleSize": 323,
+      "sampleSize": 320,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 55,
