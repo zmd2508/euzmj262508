@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T07:58:05.675Z",
-  "analyzedJobs": 8530,
+  "updatedAt": "2026-12-20T18:23:47.705Z",
+  "analyzedJobs": 8531,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
@@ -28,7 +28,7 @@
     "mecanic": {
       "tradeSlug": "mecanic",
       "label": "Mecanic",
-      "sampleSize": 376,
+      "sampleSize": 375,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 25,
@@ -50,7 +50,7 @@
     "vanzator": {
       "tradeSlug": "vanzator",
       "label": "Vânzător",
-      "sampleSize": 635,
+      "sampleSize": 634,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -72,7 +72,7 @@
     "bucatar": {
       "tradeSlug": "bucatar",
       "label": "Bucătar",
-      "sampleSize": 628,
+      "sampleSize": 625,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 20,
@@ -160,7 +160,7 @@
     "paznic": {
       "tradeSlug": "paznic",
       "label": "Paznic / Securitate",
-      "sampleSize": 168,
+      "sampleSize": 169,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -358,7 +358,7 @@
     "curier": {
       "tradeSlug": "curier",
       "label": "Curier / Livrator",
-      "sampleSize": 130,
+      "sampleSize": 131,
       "hasSufficientData": true,
       "categoryType": "curier",
       "needleAngle": 15,
@@ -424,7 +424,7 @@
     "inginer": {
       "tradeSlug": "inginer",
       "label": "Inginer",
-      "sampleSize": 324,
+      "sampleSize": 325,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 55,
