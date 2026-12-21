@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T18:23:47.705Z",
-  "analyzedJobs": 8531,
+  "updatedAt": "2026-12-21T08:54:03.998Z",
+  "analyzedJobs": 8424,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
       "tradeSlug": "sofer",
       "label": "Șofer",
-      "sampleSize": 462,
+      "sampleSize": 456,
       "hasSufficientData": true,
       "categoryType": "transport",
       "needleAngle": 15,
@@ -28,7 +28,7 @@
     "mecanic": {
       "tradeSlug": "mecanic",
       "label": "Mecanic",
-      "sampleSize": 375,
+      "sampleSize": 370,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 25,
@@ -50,7 +50,7 @@
     "vanzator": {
       "tradeSlug": "vanzator",
       "label": "Vânzător",
-      "sampleSize": 634,
+      "sampleSize": 627,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -72,7 +72,7 @@
     "bucatar": {
       "tradeSlug": "bucatar",
       "label": "Bucătar",
-      "sampleSize": 625,
+      "sampleSize": 617,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 20,
@@ -94,7 +94,7 @@
     "manipulant": {
       "tradeSlug": "manipulant",
       "label": "Manipulant marfă",
-      "sampleSize": 513,
+      "sampleSize": 504,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -40,
@@ -116,21 +116,21 @@
     "electrician": {
       "tradeSlug": "electrician",
       "label": "Electrician",
-      "sampleSize": 317,
+      "sampleSize": 313,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 30,
-      "headlineSalary": "de la ~2.850 lei net",
-      "startingNet": 2850,
+      "headlineSalary": "de la ~2.800 lei net",
+      "startingNet": 2800,
       "minLegalNet": 2700,
       "grossLegal": 4350,
-      "p25": 2850,
+      "p25": 2800,
       "median": 3150,
       "p75": 4000,
-      "entryRange": "~2.850 – 3.350 lei",
+      "entryRange": "~2.800 – 3.300 lei",
       "experiencedRange": "~3.500 – 4.500 lei",
       "narrative": {
-        "p1": "În ofertele din piață, salariile de pornire pentru debutanți încep de regulă de la <strong>~2.850 – 3.350 lei</strong> pe contract.",
+        "p1": "În ofertele din piață, salariile de pornire pentru debutanți încep de regulă de la <strong>~2.800 – 3.300 lei</strong> pe contract.",
         "p2": "La care se pot adăuga tichete de masă, bonusuri de performanță sau sporuri de tură/noapte, în funcție de companie.",
         "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.150 lei net</strong>, iar uneori poate chiar depăși <strong>~4.000 lei net</strong> în unele companii mari sau industriale."
       }
@@ -138,7 +138,7 @@
     "curatenie": {
       "tradeSlug": "curatenie",
       "label": "Curățenie / Menaj",
-      "sampleSize": 914,
+      "sampleSize": 902,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -50,
@@ -160,7 +160,7 @@
     "paznic": {
       "tradeSlug": "paznic",
       "label": "Paznic / Securitate",
-      "sampleSize": 169,
+      "sampleSize": 163,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -182,7 +182,7 @@
     "sudor": {
       "tradeSlug": "sudor",
       "label": "Sudor",
-      "sampleSize": 130,
+      "sampleSize": 127,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 25,
@@ -204,7 +204,7 @@
     "zidar": {
       "tradeSlug": "zidar",
       "label": "Zidar / Constructor",
-      "sampleSize": 345,
+      "sampleSize": 342,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -10,
@@ -226,7 +226,7 @@
     "stivuitorist": {
       "tradeSlug": "stivuitorist",
       "label": "Stivuitorist",
-      "sampleSize": 120,
+      "sampleSize": 119,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 15,
@@ -248,7 +248,7 @@
     "tamplar": {
       "tradeSlug": "tamplar",
       "label": "Tâmplar",
-      "sampleSize": 142,
+      "sampleSize": 140,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -5,
@@ -258,7 +258,7 @@
       "grossLegal": 4582,
       "p25": 3150,
       "median": 3150,
-      "p75": 3350,
+      "p75": 3450,
       "entryRange": "~3.150 – 3.650 lei",
       "experiencedRange": "~3.500 – 4.200 lei",
       "narrative": {
@@ -292,7 +292,7 @@
     "lacatus": {
       "tradeSlug": "lacatus",
       "label": "Lăcătuș mecanic",
-      "sampleSize": 135,
+      "sampleSize": 132,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -10,
@@ -302,7 +302,7 @@
       "grossLegal": 4582,
       "p25": 3150,
       "median": 3150,
-      "p75": 3800,
+      "p75": 4000,
       "entryRange": "~3.150 – 3.650 lei",
       "experiencedRange": "~3.500 – 4.200 lei",
       "narrative": {
@@ -314,7 +314,7 @@
     "croitor": {
       "tradeSlug": "croitor",
       "label": "Croitor / Confecționer",
-      "sampleSize": 206,
+      "sampleSize": 203,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -336,7 +336,7 @@
     "ospatar": {
       "tradeSlug": "ospatar",
       "label": "Ospătar / Chelner",
-      "sampleSize": 156,
+      "sampleSize": 151,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 15,
@@ -358,7 +358,7 @@
     "curier": {
       "tradeSlug": "curier",
       "label": "Curier / Livrator",
-      "sampleSize": 131,
+      "sampleSize": 132,
       "hasSufficientData": true,
       "categoryType": "curier",
       "needleAngle": 15,
@@ -380,7 +380,7 @@
     "asistent-medical": {
       "tradeSlug": "asistent-medical",
       "label": "Asistent medical",
-      "sampleSize": 184,
+      "sampleSize": 183,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 20,
@@ -402,7 +402,7 @@
     "contabil": {
       "tradeSlug": "contabil",
       "label": "Contabil / Financiar",
-      "sampleSize": 129,
+      "sampleSize": 128,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 45,
@@ -424,7 +424,7 @@
     "inginer": {
       "tradeSlug": "inginer",
       "label": "Inginer",
-      "sampleSize": 325,
+      "sampleSize": 321,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 55,
