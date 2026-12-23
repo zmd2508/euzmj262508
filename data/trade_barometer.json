@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T20:31:26.261Z",
-  "analyzedJobs": 8830,
+  "updatedAt": "2026-12-23T08:47:12.971Z",
+  "analyzedJobs": 8703,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
       "tradeSlug": "sofer",
       "label": "Șofer",
-      "sampleSize": 486,
+      "sampleSize": 474,
       "hasSufficientData": true,
       "categoryType": "transport",
       "needleAngle": 15,
@@ -28,7 +28,7 @@
     "mecanic": {
       "tradeSlug": "mecanic",
       "label": "Mecanic",
-      "sampleSize": 386,
+      "sampleSize": 375,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 25,
@@ -50,7 +50,7 @@
     "vanzator": {
       "tradeSlug": "vanzator",
       "label": "Vânzător",
-      "sampleSize": 646,
+      "sampleSize": 645,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -72,7 +72,7 @@
     "bucatar": {
       "tradeSlug": "bucatar",
       "label": "Bucătar",
-      "sampleSize": 638,
+      "sampleSize": 637,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 20,
@@ -94,7 +94,7 @@
     "manipulant": {
       "tradeSlug": "manipulant",
       "label": "Manipulant marfă",
-      "sampleSize": 538,
+      "sampleSize": 532,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -40,
@@ -116,7 +116,7 @@
     "electrician": {
       "tradeSlug": "electrician",
       "label": "Electrician",
-      "sampleSize": 326,
+      "sampleSize": 319,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 30,
@@ -138,7 +138,7 @@
     "curatenie": {
       "tradeSlug": "curatenie",
       "label": "Curățenie / Menaj",
-      "sampleSize": 950,
+      "sampleSize": 944,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -50,
@@ -160,7 +160,7 @@
     "paznic": {
       "tradeSlug": "paznic",
       "label": "Paznic / Securitate",
-      "sampleSize": 171,
+      "sampleSize": 170,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -182,7 +182,7 @@
     "sudor": {
       "tradeSlug": "sudor",
       "label": "Sudor",
-      "sampleSize": 130,
+      "sampleSize": 129,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 25,
@@ -204,7 +204,7 @@
     "zidar": {
       "tradeSlug": "zidar",
       "label": "Zidar / Constructor",
-      "sampleSize": 354,
+      "sampleSize": 344,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -10,
@@ -226,7 +226,7 @@
     "stivuitorist": {
       "tradeSlug": "stivuitorist",
       "label": "Stivuitorist",
-      "sampleSize": 117,
+      "sampleSize": 114,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 15,
@@ -235,20 +235,20 @@
       "minLegalNet": 2700,
       "grossLegal": 4350,
       "p25": 2750,
-      "median": 3100,
+      "median": 3000,
       "p75": 3400,
       "entryRange": "~2.750 – 3.250 lei",
       "experiencedRange": "~3.400 – 4.250 lei",
       "narrative": {
         "p1": "În ofertele din piață, salariile de pornire pentru debutanți încep de regulă de la <strong>~2.750 – 3.250 lei</strong> pe contract.",
         "p2": "La care se pot adăuga tichete de masă, bonusuri de performanță sau sporuri de tură/noapte, în funcție de companie.",
-        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.100 lei net</strong>, iar uneori poate chiar depăși <strong>~3.400 lei net</strong> în unele companii mari sau industriale."
+        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.000 lei net</strong>, iar uneori poate chiar depăși <strong>~3.400 lei net</strong> în unele companii mari sau industriale."
       }
     },
     "tamplar": {
       "tradeSlug": "tamplar",
       "label": "Tâmplar",
-      "sampleSize": 150,
+      "sampleSize": 144,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -5,
@@ -258,7 +258,7 @@
       "grossLegal": 4582,
       "p25": 3150,
       "median": 3150,
-      "p75": 3250,
+      "p75": 3450,
       "entryRange": "~3.150 – 3.650 lei",
       "experiencedRange": "~3.500 – 4.200 lei",
       "narrative": {
@@ -270,7 +270,7 @@
     "operator-cnc": {
       "tradeSlug": "operator-cnc",
       "label": "Operator CNC",
-      "sampleSize": 122,
+      "sampleSize": 118,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 20,
@@ -280,19 +280,19 @@
       "grossLegal": 4350,
       "p25": 2700,
       "median": 2850,
-      "p75": 3400,
+      "p75": 3450,
       "entryRange": "~2.700 – 3.200 lei",
       "experiencedRange": "~3.200 – 4.150 lei",
       "narrative": {
         "p1": "În ofertele din piață, salariile de pornire pentru debutanți încep de regulă de la <strong>~2.700 – 3.200 lei</strong> pe contract.",
         "p2": "La care se pot adăuga tichete de masă, bonusuri de performanță sau sporuri de tură/noapte, în funcție de companie.",
-        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~2.850 lei net</strong>, iar uneori poate chiar depăși <strong>~3.400 lei net</strong> în unele companii mari sau industriale."
+        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~2.850 lei net</strong>, iar uneori poate chiar depăși <strong>~3.450 lei net</strong> în unele companii mari sau industriale."
       }
     },
     "lacatus": {
       "tradeSlug": "lacatus",
       "label": "Lăcătuș mecanic",
-      "sampleSize": 134,
+      "sampleSize": 130,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -10,
@@ -302,7 +302,7 @@
       "grossLegal": 4582,
       "p25": 3150,
       "median": 3150,
-      "p75": 3800,
+      "p75": 4000,
       "entryRange": "~3.150 – 3.650 lei",
       "experiencedRange": "~3.500 – 4.200 lei",
       "narrative": {
@@ -314,7 +314,7 @@
     "croitor": {
       "tradeSlug": "croitor",
       "label": "Croitor / Confecționer",
-      "sampleSize": 204,
+      "sampleSize": 200,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -324,7 +324,7 @@
       "grossLegal": 4350,
       "p25": 2700,
       "median": 2700,
-      "p75": 2750,
+      "p75": 2800,
       "entryRange": "~2.700 – 3.200 lei",
       "experiencedRange": "~3.200 – 3.600 lei",
       "narrative": {
@@ -336,7 +336,7 @@
     "ospatar": {
       "tradeSlug": "ospatar",
       "label": "Ospătar / Chelner",
-      "sampleSize": 151,
+      "sampleSize": 150,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 15,
@@ -358,7 +358,7 @@
     "curier": {
       "tradeSlug": "curier",
       "label": "Curier / Livrator",
-      "sampleSize": 132,
+      "sampleSize": 131,
       "hasSufficientData": true,
       "categoryType": "curier",
       "needleAngle": 15,
@@ -380,7 +380,7 @@
     "asistent-medical": {
       "tradeSlug": "asistent-medical",
       "label": "Asistent medical",
-      "sampleSize": 208,
+      "sampleSize": 202,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 20,
@@ -390,19 +390,19 @@
       "grossLegal": 4350,
       "p25": 2700,
       "median": 3000,
-      "p75": 3300,
+      "p75": 3200,
       "entryRange": "~2.700 – 3.200 lei",
       "experiencedRange": "~3.450 – 4.050 lei",
       "narrative": {
         "p1": "În ofertele din piață, salariile de pornire pentru debutanți încep de regulă de la <strong>~2.700 – 3.200 lei</strong> pe contract.",
         "p2": "La care se pot adăuga tichete de masă, bonusuri de performanță sau sporuri de tură/noapte, în funcție de companie.",
-        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.000 lei net</strong>, iar uneori poate chiar depăși <strong>~3.300 lei net</strong> în unele companii mari sau industriale."
+        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.000 lei net</strong>, iar uneori poate chiar depăși <strong>~3.200 lei net</strong> în unele companii mari sau industriale."
       }
     },
     "contabil": {
       "tradeSlug": "contabil",
       "label": "Contabil / Financiar",
-      "sampleSize": 133,
+      "sampleSize": 130,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 45,
@@ -424,7 +424,7 @@
     "inginer": {
       "tradeSlug": "inginer",
       "label": "Inginer",
-      "sampleSize": 341,
+      "sampleSize": 332,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 55,
