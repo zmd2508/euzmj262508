@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T08:45:46.654Z",
-  "analyzedJobs": 8753,
+  "updatedAt": "2026-12-24T20:03:53.262Z",
+  "analyzedJobs": 8773,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
       "tradeSlug": "sofer",
       "label": "Șofer",
-      "sampleSize": 483,
+      "sampleSize": 487,
       "hasSufficientData": true,
       "categoryType": "transport",
       "needleAngle": 15,
@@ -50,7 +50,7 @@
     "vanzator": {
       "tradeSlug": "vanzator",
       "label": "Vânzător",
-      "sampleSize": 640,
+      "sampleSize": 645,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -72,7 +72,7 @@
     "bucatar": {
       "tradeSlug": "bucatar",
       "label": "Bucătar",
-      "sampleSize": 645,
+      "sampleSize": 648,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 20,
@@ -116,7 +116,7 @@
     "electrician": {
       "tradeSlug": "electrician",
       "label": "Electrician",
-      "sampleSize": 316,
+      "sampleSize": 317,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 30,
@@ -138,7 +138,7 @@
     "curatenie": {
       "tradeSlug": "curatenie",
       "label": "Curățenie / Menaj",
-      "sampleSize": 960,
+      "sampleSize": 967,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -50,
@@ -160,7 +160,7 @@
     "paznic": {
       "tradeSlug": "paznic",
       "label": "Paznic / Securitate",
-      "sampleSize": 162,
+      "sampleSize": 163,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -204,7 +204,7 @@
     "zidar": {
       "tradeSlug": "zidar",
       "label": "Zidar / Constructor",
-      "sampleSize": 346,
+      "sampleSize": 345,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -10,
@@ -226,7 +226,7 @@
     "stivuitorist": {
       "tradeSlug": "stivuitorist",
       "label": "Stivuitorist",
-      "sampleSize": 114,
+      "sampleSize": 113,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 15,
@@ -336,7 +336,7 @@
     "ospatar": {
       "tradeSlug": "ospatar",
       "label": "Ospătar / Chelner",
-      "sampleSize": 151,
+      "sampleSize": 154,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 15,
@@ -402,7 +402,7 @@
     "contabil": {
       "tradeSlug": "contabil",
       "label": "Contabil / Financiar",
-      "sampleSize": 133,
+      "sampleSize": 132,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 45,
@@ -424,7 +424,7 @@
     "inginer": {
       "tradeSlug": "inginer",
       "label": "Inginer",
-      "sampleSize": 333,
+      "sampleSize": 331,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 55,
