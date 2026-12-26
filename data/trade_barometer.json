@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T08:38:21.623Z",
-  "analyzedJobs": 8566,
+  "updatedAt": "2026-12-26T18:53:51.742Z",
+  "analyzedJobs": 8568,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
       "tradeSlug": "sofer",
       "label": "Șofer",
-      "sampleSize": 472,
+      "sampleSize": 474,
       "hasSufficientData": true,
       "categoryType": "transport",
       "needleAngle": 15,
@@ -94,7 +94,7 @@
     "manipulant": {
       "tradeSlug": "manipulant",
       "label": "Manipulant marfă",
-      "sampleSize": 515,
+      "sampleSize": 516,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -40,
