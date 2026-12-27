@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T18:53:51.742Z",
-  "analyzedJobs": 8568,
+  "updatedAt": "2026-12-27T08:43:03.697Z",
+  "analyzedJobs": 8528,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
       "tradeSlug": "sofer",
       "label": "Șofer",
-      "sampleSize": 474,
+      "sampleSize": 469,
       "hasSufficientData": true,
       "categoryType": "transport",
       "needleAngle": 15,
@@ -28,7 +28,7 @@
     "mecanic": {
       "tradeSlug": "mecanic",
       "label": "Mecanic",
-      "sampleSize": 364,
+      "sampleSize": 363,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 25,
@@ -72,7 +72,7 @@
     "bucatar": {
       "tradeSlug": "bucatar",
       "label": "Bucătar",
-      "sampleSize": 633,
+      "sampleSize": 628,
       "hasSufficientData": true,
       "categoryType": "horeca",
       "needleAngle": 20,
@@ -138,7 +138,7 @@
     "curatenie": {
       "tradeSlug": "curatenie",
       "label": "Curățenie / Menaj",
-      "sampleSize": 944,
+      "sampleSize": 943,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -50,
@@ -160,7 +160,7 @@
     "paznic": {
       "tradeSlug": "paznic",
       "label": "Paznic / Securitate",
-      "sampleSize": 159,
+      "sampleSize": 157,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -204,7 +204,7 @@
     "zidar": {
       "tradeSlug": "zidar",
       "label": "Zidar / Constructor",
-      "sampleSize": 338,
+      "sampleSize": 337,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -10,
@@ -314,7 +314,7 @@
     "croitor": {
       "tradeSlug": "croitor",
       "label": "Croitor / Confecționer",
-      "sampleSize": 194,
+      "sampleSize": 193,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -380,7 +380,7 @@
     "asistent-medical": {
       "tradeSlug": "asistent-medical",
       "label": "Asistent medical",
-      "sampleSize": 196,
+      "sampleSize": 191,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 20,
@@ -424,7 +424,7 @@
     "inginer": {
       "tradeSlug": "inginer",
       "label": "Inginer",
-      "sampleSize": 329,
+      "sampleSize": 328,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 55,
