@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T08:43:03.697Z",
-  "analyzedJobs": 8528,
+  "updatedAt": "2026-12-27T19:06:38.833Z",
+  "analyzedJobs": 8532,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
@@ -50,7 +50,7 @@
     "vanzator": {
       "tradeSlug": "vanzator",
       "label": "Vânzător",
-      "sampleSize": 623,
+      "sampleSize": 625,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -138,7 +138,7 @@
     "curatenie": {
       "tradeSlug": "curatenie",
       "label": "Curățenie / Menaj",
-      "sampleSize": 943,
+      "sampleSize": 944,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -50,
@@ -248,7 +248,7 @@
     "tamplar": {
       "tradeSlug": "tamplar",
       "label": "Tâmplar",
-      "sampleSize": 142,
+      "sampleSize": 144,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -5,
@@ -258,7 +258,7 @@
       "grossLegal": 4582,
       "p25": 3150,
       "median": 3150,
-      "p75": 3350,
+      "p75": 3450,
       "entryRange": "~3.150 – 3.650 lei",
       "experiencedRange": "~3.500 – 4.200 lei",
       "narrative": {
@@ -314,7 +314,7 @@
     "croitor": {
       "tradeSlug": "croitor",
       "label": "Croitor / Confecționer",
-      "sampleSize": 193,
+      "sampleSize": 194,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
