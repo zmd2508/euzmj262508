@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T09:42:47.832Z",
-  "analyzedJobs": 6215,
+  "updatedAt": "2027-01-01T21:25:27.397Z",
+  "analyzedJobs": 6214,
   "source": "euzmj_scraper",
   "trades": {
     "sofer": {
@@ -292,7 +292,7 @@
     "lacatus": {
       "tradeSlug": "lacatus",
       "label": "Lăcătuș mecanic",
-      "sampleSize": 99,
+      "sampleSize": 98,
       "hasSufficientData": true,
       "categoryType": "construction",
       "needleAngle": -10,
@@ -314,7 +314,7 @@
     "croitor": {
       "tradeSlug": "croitor",
       "label": "Croitor / Confecționer",
-      "sampleSize": 108,
+      "sampleSize": 111,
       "hasSufficientData": true,
       "categoryType": "minimum_wage",
       "needleAngle": -45,
@@ -402,23 +402,23 @@
     "contabil": {
       "tradeSlug": "contabil",
       "label": "Contabil / Financiar",
-      "sampleSize": 90,
+      "sampleSize": 89,
       "hasSufficientData": true,
       "categoryType": "skilled",
       "needleAngle": 45,
-      "headlineSalary": "de la ~2.850 lei net",
-      "startingNet": 2850,
+      "headlineSalary": "de la ~3.000 lei net",
+      "startingNet": 3000,
       "minLegalNet": 2700,
       "grossLegal": 4350,
-      "p25": 2850,
+      "p25": 3000,
       "median": 3650,
-      "p75": 5000,
-      "entryRange": "~2.850 – 3.350 lei",
+      "p75": 5100,
+      "entryRange": "~3.000 – 3.500 lei",
       "experiencedRange": "~3.700 – 5.550 lei",
       "narrative": {
-        "p1": "În ofertele din piață, salariile de pornire pentru debutanți încep de regulă de la <strong>~2.850 – 3.350 lei</strong> pe contract.",
+        "p1": "În ofertele din piață, salariile de pornire pentru debutanți încep de regulă de la <strong>~3.000 – 3.500 lei</strong> pe contract.",
         "p2": "La care se pot adăuga tichete de masă, bonusuri de performanță sau sporuri de tură/noapte, în funcție de companie.",
-        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.650 lei net</strong>, iar uneori poate chiar depăși <strong>~5.000 lei net</strong> în unele companii mari sau industriale."
+        "p3": "Pentru specialiști cu experiență sau autorizații recunoscute, mediana pieței ajunge la <strong>~3.650 lei net</strong>, iar uneori poate chiar depăși <strong>~5.100 lei net</strong> în unele companii mari sau industriale."
       }
     },
     "inginer": {
